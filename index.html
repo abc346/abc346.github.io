@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PearlStack — A fresh bead puzzle every day</title>
+<meta name="description" content="PearlStack is a calm, tactile bead puzzle. Fit 12 jewel pieces into 55 cells on a wooden board. A new puzzle every day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#f8f1e3;color:#4a3226;font-family:'Nunito',system-ui,sans-serif;line-height:1.65}
+  main{max-width:680px;margin:0 auto;padding:48px 22px 64px;text-align:center}
+  .logo{width:96px;height:96px;margin:0 auto 8px}
+  h1{font-family:'Baloo 2','Nunito',system-ui,sans-serif;font-weight:800;font-size:clamp(2.4rem,9vw,3.2rem);margin:0;line-height:1}
+  .tag{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#a08a6d;margin:10px 0 0}
+  .lead{font-size:1.1rem;color:#6b5844;max-width:520px;margin:20px auto}
+  .board{margin:28px auto 8px;width:min(100%,420px);background:linear-gradient(160deg,#a9744f,#8b5e3c);border-radius:20px;padding:12px;box-shadow:0 4px 0 #6f4527,0 12px 24px rgba(74,50,38,.25);display:grid;grid-template-columns:repeat(11,1fr);gap:4px}
+  .board i{display:block;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 60%,#e7cb90,#d9b57e);box-shadow:inset 0 2px 4px rgba(74,50,38,.35)}
+  .board i:nth-child(even){background:radial-gradient(circle at 50% 60%,#f2ddab,#e7cb90)}
+  .board b{display:block;aspect-ratio:1;border-radius:50%;box-shadow:inset 0 -3px 4px rgba(0,0,0,.25),0 2px 3px rgba(74,50,38,.35)}
+  .features{text-align:left;max-width:520px;margin:32px auto 0}
+  .features h2{font-family:'Baloo 2','Nunito',system-ui,sans-serif;font-size:1.25rem;margin:0 0 8px;text-align:center}
+  .features ul{list-style:none;padding:0;margin:0}
+  .features li{background:#fffdf7;border:1px solid #e5d9bd;border-bottom:3px solid #e5d9bd;border-radius:14px;padding:12px 16px;margin:10px 0}
+  .features li b{color:#4a3226}
+  .play{margin:36px auto 0;background:#fffdf7;border:1px dashed #d9c39a;border-radius:14px;padding:20px;color:#8a7355;max-width:520px}
+  .play b{color:#4a3226}
+  footer{margin-top:48px;color:#a08a6d;font-size:.9rem}
+  footer a{color:#c98a1f}
+</style>
+</head>
+<body>
+<main>
+  <svg class="logo" viewBox="0 0 96 96" aria-label="PearlStack logo">
+    <circle cx="48" cy="14" r="11" fill="#ef476f"/>
+    <circle cx="32" cy="32" r="11" fill="#ffc43d"/><circle cx="64" cy="32" r="11" fill="#06d6a0"/>
+    <circle cx="16" cy="52" r="11" fill="#4a90d9"/><circle cx="48" cy="52" r="11" fill="#9b5de5"/><circle cx="80" cy="52" r="11" fill="#f15bb5"/>
+    <circle cx="32" cy="76" r="11" fill="#f78c3c"/><circle cx="64" cy="76" r="11" fill="#1b9aaa"/>
+  </svg>
+  <h1>PearlStack</h1>
+  <p class="tag">A fresh bead puzzle every day</p>
+  <p class="lead">Fit 12 jewel-toned pieces onto an 11×5 wooden board and fill all 55 cells. Simple to learn, hard to put down.</p>
+
+  <div class="board" aria-hidden="true">
+    <b style="background:#4a90d9"></b><b style="background:#4a90d9"></b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    <b style="background:#4a90d9"></b><b style="background:#4a90d9"></b><b style="background:#4a90d9"></b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    <i></i><b style="background:#ffc43d"></b><b style="background:#ffc43d"></b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    <i></i><b style="background:#ffc43d"></b><b style="background:#ffc43d"></b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+  </div>
+
+  <div class="features">
+    <h2>How to play</h2>
+    <ul>
+      <li><b>Daily puzzle</b> — one fresh puzzle every day, the same for everyone. Solve it, then compare your streak.</li>
+      <li><b>Free play</b> — unlimited puzzles on demand, never repeated.</li>
+      <li><b>Smart hints</b> — a hint skips pieces you already placed correctly, and moves any blocking piece back to the tray.</li>
+      <li><b>Two themes</b> — warm Wood and Midnight dark, switchable in the app.</li>
+    </ul>
+  </div>
+
+  <div class="play">
+    <b>Coming soon to Google Play</b><br>
+    PearlStack for Android — daily bead puzzles, free hints, and no account needed.
+  </div>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a><br><br>
+    © 2026 PearlStack
+  </footer>
+</main>
+</body>
+</html>
